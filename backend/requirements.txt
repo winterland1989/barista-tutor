@@ -1,0 +1,7 @@
+livekit-agents[codecs]>=1.4
+livekit-plugins-openai>=1.4
+livekit-plugins-silero>=1.4
+livekit-api>=1.0
+fastapi>=0.110.0
+uvicorn>=0.29.0
+python-dotenv>=1.0.0
